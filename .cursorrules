@@ -1,0 +1,17 @@
+# FinPulse AI — Cursor & AI Builder Rules
+
+## Project Overview
+You are working on **FinPulse AI**, a modular, production-ready FinTech & SaaS Analytics starter template built with **React 19, TypeScript, Vite, and Tailwind CSS v4**.
+
+## Architecture & File Structure
+- `src/components/layout/` — Global structural components (`Navbar.tsx`, `Footer.tsx`).
+- `src/components/sections/` — Standalone landing page sections (`Hero.tsx`, `DashboardPreview.tsx`, `Features.tsx`, `Pricing.tsx`, `Testimonials.tsx`, `Faq.tsx`).
+- `src/components/ui/` — Reusable UI primitives (`Button.tsx`, `Badge.tsx`, `Modal.tsx`).
+- `src/data/` — Centralized mock data and configuration (`siteData.ts`) so buyers can customize text, metrics, and plans in one place.
+
+## Coding Standards
+1. **TypeScript First:** Always define explicit interfaces/types for component props. Never use `any`.
+2. **Tailwind CSS Only:** Use utility classes directly. Keep color tokens consistent: primary accent is `indigo-600` (`hover:bg-indigo-700`), neutral backgrounds are `white` and `slate-50`, text is `slate-900` and `slate-600`.
+3. **Icons:** Use `lucide-react` exclusively for all icons.
+4. **Responsiveness:** Mobile-first approach. Every grid or flex layout must adapt cleanly down to `360px` width without horizontal overflow.
+5. **Modularity:** Keep components self-contained so users can copy-paste individual sections into other React/Next.js projects without dependency bloat.
